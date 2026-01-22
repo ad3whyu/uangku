@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="main_tosca">#197D6B</color>
+    <color name="bg_screen">#F5F5F5</color>
+    <color name="white">#ffffff</color>
+    <color name="black">#000000</color>
+
+    <color name="cat_blue">#4E75FB</color>
+    <color name="cat_pink">#F35961</color>
+    <color name="cat_orange">#FF7700</color>
+    <color name="cat_purple">#9B3FF7</color>
+    <color name="cat_green">#28BF3C</color>
+    <color name="bar_fill">#1F9A87</color>
+    <color name="bar_track">#B4E0DA</color>
+    <color name="status_failed">#FF000D</color>
+    <color name="status_success">#10C025</color>
+    <color name="gray_text">#757575</color>
+    <color name="gray_stroke">#E0E0E0</color>
+</resources>

@@ -1,0 +1,39 @@
+<resources>
+    <string name="app_name">uangku</string>
+    <string-array name="months_array">
+        <item>Januari</item>
+        <item>Februari</item>
+        <item>Maret</item>
+        <item>April</item>
+        <item>Mei</item>
+        <item>Juni</item>
+        <item>Juli</item>
+        <item>Agustus</item>
+        <item>September</item>
+        <item>Oktober</item>
+        <item>November</item>
+        <item>Desember</item>
+    </string-array>
+    <string-array name="cat_planning">
+        <item>Rumah</item>
+        <item>Transportasi</item>
+        <item>Pendidikan</item>
+        <item>Kesehatan</item>
+        <item>Pribadi</item>
+    </string-array>
+
+    <string-array name="cat_income">
+        <item>Gaji</item>
+        <item>Freelance</item>
+        <item>Bonus</item>
+        <item>Investasi</item>
+    </string-array>
+
+    <string-array name="cat_expense">
+        <item>Makan</item>
+        <item>Transportasi</item>
+        <item>Belanja</item>
+        <item>Tagihan</item>
+        <item>Hiburan</item>
+    </string-array>
+</resources>
